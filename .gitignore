@@ -1,0 +1,17 @@
+# Compiled lab binaries (no extension)
+hello
+01_parallelism_scaling
+02_false_sharing
+[0-9][0-9]_*
+!*.cpp
+!*.c
+!*.h
+!*.hpp
+!*.pdf
+!*.md
+
+# Build & profiling artifacts
+*.o
+*.out
+perf.data*
+*.d

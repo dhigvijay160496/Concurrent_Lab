@@ -1,7 +1,7 @@
 # Uses CXX / CC exported by the Yocto SDK (source ~/jetson-sdk/environment-setup-armv8a-poky-linux)
 OPT           ?= -O2
 WARN          ?= -Wall -Wextra
-STD_CXX       ?= -std=c++17
+STD_CXX       ?= -std=c++20
 STD_C         ?= -std=c11
 PTHREAD       ?= -pthread
 EXTRA_FLAGS   ?=

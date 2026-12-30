@@ -1,0 +1,5 @@
+{
+   <barrier>
+   drd:ConflictingAccess
+   fun:*arrive_and_wait*
+}
